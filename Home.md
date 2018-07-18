@@ -15,3 +15,5 @@ spring boot: MySql,Redis,WebSocket
 * GreedDao: https://github.com/greenrobot/greenDAO
 * Glide: https://github.com/bumptech/glide
 * Butterknife: https://github.com/JakeWharton/butterknife
+### 加密
+* 非对称加密（待定）
