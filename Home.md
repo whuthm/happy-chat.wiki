@@ -9,6 +9,7 @@ Welcome to the happy-chat wiki!
 * https://developers.google.com/protocol-buffers/
 * https://medium.com/@elye.project/simple-android-protobuf-tutorial-with-actual-code-bfb581299f47
 * https://github.com/dcodeIO/ProtoBuf.js
+* https://github.com/google/protobuf/tree/master/js
 ### 后端
 spring boot: MySql,Redis,WebSocket
 ### Android
